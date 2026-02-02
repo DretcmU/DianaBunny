@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Conejito de Diana 🐰💖</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Diana 💕 Tu conejito siempre te acompaña</h1>
+
+<div class="bunny-container">
+
+  <!-- Burbuja -->
+  <div id="bubble">Hola Diana, pensé en ti 🐰</div>
+
+  <!-- Conejo completo -->
+  <div class="bunny happy" id="bunny" onclick="tickleBunny()">
+
+    <div class="ear left"></div>
+    <div class="ear right"></div>
+
+    <div class="face">
+      <div class="eye left"></div>
+      <div class="eye right"></div>
+      <div class="blush left"></div>
+      <div class="blush right"></div>
+      <div class="nose"></div>
+      <div class="mouth"></div>
+    </div>
+  </div>
+
+</div>
+
+<div class="chat">
+  <input id="userMsg" placeholder="Cuéntame cómo te sientes, Diana...">
+  <button onclick="sendMsg()">Enviar</button>
+</div>
+
+<button onclick="feed()">🥕 Dar zanahoria</button>
+
+<script src="app.js"></script>
+</body>
+</html>
